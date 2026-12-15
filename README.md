@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🎫 Evente — Live Event Discovery & Ticket Booking App
+# Evente: Live Event Discovery & Ticket Booking App
 
 ### Discover events near you and book tickets in seconds.
 
@@ -15,28 +15,28 @@
 
 ---
 
-## ✨ Overview
+## Overview
 
-**Evente** is a live event discovery and ticket booking app that helps people find concerts, shows, and local events nearby — and book a ticket in just a few taps. It also gives organizers a simple way to list events and sell tickets directly through the app.
-
----
-
-## 💼 Why Users (and Clients) Love This
-
-- 📍 **Discover Events Nearby** — Personalized event feed based on location and interests
-- 🎟️ **Instant Ticket Booking** — Browse, select seats, and book — all in one smooth flow
-- 📱 **Digital E-Tickets** — QR-code tickets for fast, contactless entry
-- 💳 **Secure Payments** — Fast, encrypted checkout for every booking
-- 🔔 **Smart Reminders** — Notifications before an event so tickets are never forgotten
-- 🗺️ **Seat Selection & Venue Maps** — Visual seat maps for a clear, confident booking
-- 📤 **Social Sharing** — Users can invite friends to events directly from the app
-- ⭐ **Reviews & Ratings** — Build trust with feedback from past attendees
-- 🧑‍💼 **Organizer Dashboard** — Event creators can list events and track ticket sales live
-- 🌍 **Multi-Category Events** — Concerts, sports, comedy, workshops, and more in one app
+**Evente** is a live event discovery and ticket booking app that helps people find concerts, shows, and local events nearby: and book a ticket in just a few taps. It also gives organizers a simple way to list events and sell tickets directly through the app.
 
 ---
 
-## 🧱 How It Works
+## Why Users (and Clients) Love This
+
+- **Discover Events Nearby**: Personalized event feed based on location and interests
+- **Instant Ticket Booking**: Browse, select seats, and book: all in one smooth flow
+- **Digital E-Tickets**: QR-code tickets for fast, contactless entry
+- **Secure Payments**: Fast, encrypted checkout for every booking
+- **Smart Reminders**: Notifications before an event so tickets are never forgotten
+- **Seat Selection & Venue Maps**: Visual seat maps for a clear, confident booking
+- **Social Sharing**: Users can invite friends to events directly from the app
+- **Reviews & Ratings**: Build trust with feedback from past attendees
+- ‍ **Organizer Dashboard**: Event creators can list events and track ticket sales live
+- **Multi-Category Events**: Concerts, sports, comedy, workshops, and more in one app
+
+---
+
+## How It Works
 
 | Feature | Experience |
 |---|---|
@@ -48,7 +48,7 @@
 
 ---
 
-## 🛠️ Tech Stack (Under the Hood)
+## Tech Stack (Under the Hood)
 
 **Mobile App:** React Native (single codebase for iOS & Android)
 **Backend:** Node.js, TypeScript powering bookings, payments, and event data
@@ -59,7 +59,7 @@ This stack keeps discovery and booking **fast, smooth, and reliable**, even duri
 
 ---
 
-## 🎯 Who This Is For
+## Who This Is For
 
 - Event organizers & ticketing startups
 - Venues, promoters, and entertainment brands
@@ -68,26 +68,26 @@ This stack keeps discovery and booking **fast, smooth, and reliable**, even duri
 
 ---
 
-## 🤝 Let's Build Yours
+## Let's Build Yours
 
 This project showcases a production-ready event discovery and ticket booking app. If you're looking to launch your own events or ticketing platform, I can design and build it end-to-end.
 
 ---
 
-## 👨‍💻 About the Developer
+## ‍ About the Developer
 
-**Haseeb P.** — Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
+**Haseeb P.**: Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
 
-I help founders and businesses turn complex ideas into seamless, scalable digital products — without wasting time or money on poor execution.
+I help founders and businesses turn complex ideas into smooth, scalable digital products: without wasting time or money on poor execution.
 
 **Why Work With Me?**
 
-- 🏆 **10+ Years of Experience** leading UI/UX design & product development
-- 📱 **2M+ Users** interacting with mobile/web apps I've designed & built
-- 🔁 **End-to-End Delivery** — from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
-- ⚙️ **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
-- 🧰 **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
+- **10+ Years of Experience** leading UI/UX design & product development
+- **2M+ Users** interacting with mobile/web apps I've designed & built
+- **End-to-End Delivery**: from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
+- **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
+- **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
 
-📧 **Email:** ha33267@gmail.com
+ **Email:** ha33267@gmail.com
 
-> 💬 Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
+> Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
